@@ -1,10 +1,10 @@
-# 🛍️ Customer Shopping Behavior Analysis
+# Customer Shopping Behavior Analysis
 
 > *End-to-end data analysis project uncovering consumer trends to drive smarter business decisions.*
 
 ---
 
-## 📌 Overview
+## Overview
 
 A leading retail company wanted to better understand its customers' shopping behavior in order to improve sales, customer satisfaction, and long-term loyalty. This project analyzes a dataset of **3,900 customer records** across **18 variables** using a full data pipeline — from raw data cleaning to interactive visualization.
 
@@ -13,7 +13,7 @@ A leading retail company wanted to better understand its customers' shopping beh
 
 ---
 
-## 🗂️ Repository Structure
+## Repository Structure
 
 ```
 customer-shopping-behavior-analysis/
@@ -35,7 +35,7 @@ customer-shopping-behavior-analysis/
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 | Phase | Tool | Purpose |
 |-------|------|---------|
@@ -46,7 +46,7 @@ customer-shopping-behavior-analysis/
 
 ---
 
-## 🔄 Data Preparation (Python)
+## Data Preparation (Python)
 
 **File:** `python/Customer_Shopping_Behavior_Analysis.ipynb`
 
@@ -64,7 +64,7 @@ Steps performed:
 
 ---
 
-## 🗄️ SQL Analysis
+## SQL Analysis
 
 **File:** `sql/analysis_queries.sql`
 
@@ -85,7 +85,7 @@ Steps performed:
 
 ---
 
-## 📊 Key Findings
+## Key Findings
 
 | # | Finding | Detail |
 |---|---------|--------|
@@ -99,13 +99,13 @@ Steps performed:
 
 ---
 
-## 📈 Dashboard (Power BI)
+## Dashboard (Power BI)
 
 **File:** `powerbi/customer_behavior_dashboard.pbix`
 
 **KPIs displayed:**
-- 🧑‍🤝‍🧑 **3,900** Customers
-- 💰 **$59.76** Average Purchase Amount
+- **3,900** Customers
+- **$59.76** Average Purchase Amount
 - ⭐ **3.75 / 5** Average Review Rating
 
 **Visuals included:**
@@ -117,7 +117,7 @@ Steps performed:
 
 ---
 
-## 💡 Business Recommendations
+## Business Recommendations
 
 1. **Grow the Subscriber Base** — Introduce tiered subscription plans targeting the 73% non-subscribers with perks like early access and free shipping
 2. **Target Female Customers** — Dedicated female-focused collections could unlock an under-served segment (currently 32.3% of revenue)
@@ -128,7 +128,7 @@ Steps performed:
 
 ---
 
-## 📦 Dataset
+## Dataset
 
 | Property | Value |
 |----------|-------|
@@ -140,13 +140,13 @@ Steps performed:
 
 ---
 
-## 👤 Author
+## Author
 
 **Hamza Idrissi Meliani**
 Mathematics and Systems Engineering Student
-📅 March 2026
+March 2026
 ---
 
-## 📄 License
+## License
 
 This project is for academic and educational purposes.
